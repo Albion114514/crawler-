@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python爬虫学习笔记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶部导航区 -->
+    <header class="header">
+        <div class="container">
+            <h1>Python爬虫学习笔记</h1>
+            <div class="header-buttons">
+                <button id="backToTop" class="header-button">返回顶部</button>
+                <button id="toggleTheme" class="header-button">切换主题</button>
+                <button id="toggleToc" class="header-button">目录切换</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="main-content">
+        <div class="container">
+            <!-- 侧边目录区 -->
+            <aside class="sidebar" id="sidebar">
+                <h2>目录</h2>
+                <nav class="nav-menu">
+                    <div class="nav-section">
+                        <h3>文档1：url学习笔记</h3>
+                        <ul id="nav-document1"></ul>
+                    </div>
+                    <div class="nav-section">
+                        <h3>文档2：解析学习笔记</h3>
+                        <ul id="nav-document2"></ul>
+                    </div>
+                </nav>
+            </aside>
+
+            <!-- 主内容区 -->
+            <section class="content">
+                <!-- 文档1：url学习笔记 -->
+                <article class="document" id="document1">
+                    <h2 class="document-title">Python urllib网络爬虫入门学习笔记</h2>
+                    <h3 class="document-subtitle">参考文件:ur10.py~ur114_1.py等</h3>
+
+                    <section class="chapter" id="chapter1-1">
+                        <h3 class="chapter-title">
+                            一、urllib是干嘛的?
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>Python内置的urllib模块，可以做三件核心事情：</p>
+                            <ul>
+                                <li>发请求：访问网页、接口（HTML、JSON等）</li>
+                                <li>收响应：拿到网页源码、接口返回的数据、状态码、响应头等</li>
+                                <li>进阶功能：代理、Cookie、异常处理、压缩内容解码等</li>
+                            </ul>
+                            <p>这些代码基本围绕这几件事展开，按难度从低到高：</p>
+                            <ol>
+                                <li>先用urlopen直接访问网页（ur11.py, ur12.py）</li>
+                                <li>再学下载文件（ur13.py）</li>
+                                <li>然后学带参数的GET/POST 请求（ur14.py, ur15.py, ur16.py, ur17.py）</li>
+                                <li>再到解析HTML/JSON，分页爬取（ur18.py, ur18_1.py, ur19.py, ur19_1.py, ur111.py, url11_1.py ）</li>
+                                <li>最后是异常、压缩、Handler、代理池（ur10false.py, ur112.py, ur13.py, ur114.py, ur114_1.py）</li>
+                            </ol>
+                            <p>建议你按这个顺序学，一步步往上叠。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-2">
+                        <h3 class="chapter-title">
+                            二、最基础：用urlopen打开网页（ur11.py, ur12.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <h4 class="section-title">1. 打开网页、读取内容</h4>
+                            <pre><code class="python">import urllib.request
+url = 'http://www.baidu.com'
+response = urllib.request.urlopen(url)
+# 读取网页内容（bytes）
+content_bytes = response.read()
+# 解码成字符串（网页一般是utf-8）
+content = content_bytes.decode('utf-8')
+print(content)</code></pre>
+                            <p>关键点：</p>
+                            <ul>
+                                <li>urlopen(url)返回的是一个HTTPResponse对象</li>
+                                <li>read()返回二进制，需要.decode('utf-8')才能变成字符串</li>
+                                <li>如果中文是乱码，通常和编码有关</li>
+                            </ul>
+
+                            <h4 class="section-title">2. 响应对象还能干嘛？（ur12.py）</h4>
+                            <pre><code class="python">print(response.getcode())  # 状态码，200表示成功
+print(response.geturl())  # 实际访问的URL
+print(response.getheaders())  # 响应头（服务器信息等）</code></pre>
+                            <p>这几行是调试爬虫的好帮手：</p>
+                            <p>状态码不对、头信息不对，都可以从这里排查。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-3">
+                        <h3 class="chapter-title">
+                            三、下载网页和图片（ur3.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>urllib.request.urlretrieve可以直接把资源保存到本地：</p>
+                            <pre><code class="python">import urllib.request
+# 下载网页
+urllib.request.urlretrieve('http://www.baidu.com', 'baidu.html')
+# 下载图片
+img_url = 'https://i0.hdslb.com/xxx.jpg'
+urllib.request.urlretrieve(img_url, 'OVERWATCH_0.jpg')</code></pre>
+                            <p>适合：</p>
+                            <ul>
+                                <li>下载静态资源（图片/HTML/视频等）</li>
+                                <li>不太需要自定义请求头的简单场景</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-4">
+                        <h3 class="chapter-title">
+                            四、防止中文输出乱码：sys.stdout.reconfigure（多文件）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>很多文件开头都有：</p>
+                            <pre><code class="python">import sys
+sys.stdout.reconfigure(encoding='utf-8')</code></pre>
+                            <p>含义是：</p>
+                            <p>把「终端标准输出」改成utf-8，防止print中文时出现乱码。在Windows上尤其有用。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-5">
+                        <h3 class="chapter-title">
+                            五、带参数的GET请求（ur14.py, ur15.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <h4 class="section-title">1. 手工拼URL（ur14.py）</h4>
+                            <pre><code class="python">import urllib.parse
+search_query = '尚硅谷'
+encoded_query = urllib.parse.quote(search_query)  # 把中文转成%E5%8B%9AE7%8A%18%5E8B0B7这种
+url = 'https://www.baidu.com/s?wd=' + encoded_query</code></pre>
+                            <p>quote：对单个字符串进行URL编码</p>
+
+                            <h4 class="section-title">2. 用urlencode自动拼多个参数（ur15.py）</h4>
+                            <pre><code class="python">import urllib.parse
+base_url = 'http://www.baidu.com/s?'
+data = {
+    'wd': '尚硅谷',
+    'sex': '男'
+}
+query_string = urllib.parse.urlencode(data)
+url = base_url + query_string  # => wd=尚硅谷&sex=男 会被编码成wd=%E5%8B%9A%E7%A1%85%E8%B0%B7&sex=%E7%94%B7</code></pre>
+                            <p>结论：</p>
+                            <ul>
+                                <li>一两个中文参数，用quote</li>
+                                <li>一坨键值对，直接用urlencode</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-6">
+                        <h3 class="chapter-title">
+                            六、伪装浏览器：加请求头（Headers）（ur14.py, ur15.py等）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>很多网站会根据User-Agent/Referer/Cookie判断你是不是「正常用户」。典型写法：</p>
+                            <pre><code class="python">import urllib.request
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36"
+}
+request = urllib.request.Request(url=url, headers=headers)
+response = urllib.request.urlopen(request)
+content = response.read().decode('utf-8')</code></pre>
+                            <p>常见几个字段：</p>
+                            <ul>
+                                <li>User-Agent：告诉服务器「我是哪个浏览器」</li>
+                                <li>Referer：表示「我是从哪个页面点过来的」，很多反爬基于这个</li>
+                                <li>Cookie：包含登录状态、个性设置等，爬一些需要登录的页面时非常关键</li>
+                            </ul>
+                            <p>在这些代码里，基本所有正式爬虫请求都带了headers，这是一个好习惯。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-7">
+                        <h3 class="chapter-title">
+                            七、POST请求+JSON接口（ur16.py, ur17.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <h4 class="section-title">1. 表单/JSON提交（以百度翻译简易接口sug为例：ur16.py）</h4>
+                            <pre><code class="python">import urllib.request
+import urllib.parse
+import json
+base_url = 'https://fanyi.baidu.com/sug'
+data = {
+    'kw': 'crawler'
+}
+# 1) 编码成表单格式
+data_encoded = urllib.parse.urlencode(data).encode('utf-8')
+headers = {
+    "User-Agent": "Mozilla/5.0(...略...)"
+}
+request = urllib.request.Request(url=base_url, data=data_encoded, headers=headers)
+response = urllib.request.urlopen(request)
+result = response.read().decode('utf-8')
+# 2) 解析JSON
+data_json = json.loads(result)
+print(data_json)</code></pre>
+                            <p>要点：</p>
+                            <ul>
+                                <li>POST请求时，Request里传入data，并且必须是bytes</li>
+                                <li>常用搭档：json.loads把返回的字符串转成Python字典</li>
+                            </ul>
+
+                            <h4 class="section-title">2. 更复杂的POST+SSE流式响应（ur17.py, ur17_1.py）</h4>
+                            <p>在ur17.py/ur17_1.py里，做的是更复杂的百度翻译接口：</p>
+                            <ul>
+                                <li>请求体是JSON：json.dumps(data).encode('utf-8')</li>
+                                <li>响应是SSE（Server-Sent Events）流式数据</li>
+                                <li>需要一行行解析，最后从JSON里提取翻译结果</li>
+                            </ul>
+                            <p>如果你刚入门，可以先理解两点：</p>
+                            <ul>
+                                <li>POST的本质：就是把数据作为请求体发给服务器</li>
+                                <li>SSE本质：服务器持续往你这边「推送」数据，而不是一次性返回</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-8">
+                        <h3 class="chapter-title">
+                            八、解析HTML：用BeautifulSoup提取信息（ur18_1.py, ur111_1.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <h4 class="section-title">1. 基本流程</h4>
+                            <p>以豆瓣「正在上映电影」为例（ur18_1.py）：</p>
+                            <pre><code class="python">from bs4 import BeautifulSoup
+import urllib.request
+# 1. 发送请求，拿到HTML
+request = urllib.request.Request(url=url, headers=headers)
+response = urllib.request.urlopen(request)
+html = response.read().decode('utf-8')
+soup = BeautifulSoup(html, 'lxml')  # 2. 创建BeautifulSoup对象
+# 3. 按页面结构查找元素
+nowplaying_container = soup.find('div', id='nowplaying')
+for item in nowplaying_container.find_all('li', class_='list-item'):
+    title = item['data-title']
+    score = item['data-score']
+    print(title, score)</code></pre>
+                            <p>你会在代码里看到类似的步骤：</p>
+                            <ul>
+                                <li>soup.find(...)先定位一个大的容器</li>
+                                <li>find_all(...)遍历每一条记录</li>
+                                <li>从tag, attrs或tag.text里取具体信息</li>
+                            </ul>
+
+                            <h4 class="section-title">2. 书籍信息提取（ur111_1.py）</h4>
+                            <p>ur111_1.py对豆瓣「新书速递」页面做了类似的事情：</p>
+                            <ul>
+                                <li>先请求https://book.douban.com/latest?......</li>
+                                <li>再用BeautifulSoup找到每一本书对应的元素</li>
+                                <li>提取标题/作者/评分/简介等，并保存/打印</li>
+                            </ul>
+                            <p>这一块是从「能访问网页」到「真正拿到有用数据」的关键过渡。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-9">
+                        <h3 class="chapter-title">
+                            九、解析JSON+分页爬取（ur19.py, ur19_1.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>以豆瓣「热门电影JSON接口」为例：</p>
+                            <h4 class="section-title">1. 无限滚动的本质=分页接口</h4>
+                            <p>ur19.py的思路是：</p>
+                            <ul>
+                                <li>有一个URL模板，里面有start和limit</li>
+                                <li>每次请求20条（limit=20），start从0开始</li>
+                                <li>请求完一页就start+=limit，继续请求下一页</li>
+                                <li>中间time.sleep(3)稍微等一下，别爬太快</li>
+                            </ul>
+                            <p>代码骨架类似：</p>
+                            <pre><code class="python">import time
+import json
+import urllib.request
+start = 0
+limit = 20
+while True:
+    url = f"...start={start}&limit={limit}&category=热门&type=全部"
+    request = urllib.request.Request(url=url, headers=headers)
+    response = urllib.request.urlopen(request)
+    content = response.read().decode('utf-8')
+    data = json.loads(content)
+    # 打印/保存这一页数据
+    print(data)
+    start += limit
+    time.sleep(3)</code></pre>
+                            <p>ur19_1.py则更进一步：</p>
+                            <ul>
+                                <li>把URL构造封装到build_url()</li>
+                                <li>把请求封装进fetch_page_data()</li>
+                                <li>把解析和保存写成单独的函数</li>
+                                <li>当发现已经到最后一页或没数据时，优雅地退出循环</li>
+                            </ul>
+                            <p>这就是「从练习脚本」到「结构化小项目」的过渡。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-10">
+                        <h3 class="chapter-title">
+                            十、异常处理：URLError 和 HTTPError（ur111_1.py, ur112.py, ur114.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>常见异常类：</p>
+                            <pre><code class="python">from urllib.error import URLError, HTTPError
+try:
+    response = urllib.request.urlopen(request)
+    content = response.read().decode('utf-8')
+except HTTPError as e:
+    print(f"HTTP错误：状态码{e.code}，原因：{e.reason}")
+except URLError as e:
+    print(f"URL错误：{e.reason}")
+except Exception as e:
+    print(f"其他错误：{str(e)}")</code></pre>
+                            <p>简单理解：</p>
+                            <ul>
+                                <li>HTTPError：服务器有响应，但是是404/500等错误码</li>
+                                <li>URLError：连不上服务器/域名错误/代理失败等网络层面的错误</li>
+                            </ul>
+                            <p>在代理验证（ur114.py, ur114_1.py）和gzip接口（ur112.py）里都有运用。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter1-11">
+                        <h3 class="chapter-title">
+                            十一、压缩响应：gzip解压（ur116f1.py, ur112.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>有些网站为了节省流量，会用gzip压缩响应内容。从代码看，大致流程是：</p>
+                            <pre><code class="python">import gzip
+from io import BytesIO
+content = response.read()  # 先读出字节
+buf = BytesIO(content)  # 包装成字节流
+f = gzip.GzipFile(fileobj=buf)  # 用GzipFile解压
+decompressed_data = f.read().decode('utf-8')</code></pre>
+                        </div>
+                    </section>
+                </article>
+
+                <!-- 文档2：解析学习笔记 -->
+                <article class="document" id="document2">
+                    <h2 class="document-title">网页解析与数据爬取初学者学习笔记</h2>
+
+                    <section class="chapter" id="chapter2-1">
+                        <h3 class="chapter-title">
+                            一、学习目标与内容概述
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>本笔记基于文件夹中的实战代码，涵盖网页数据解析的核心技术，包括XPath、BeautifulSoup等解析工具，以及数据存储、动态网页爬取等实用技能，适合零基础入门爬虫与数据解析的学习者。</p>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter2-2">
+                        <h3 class="chapter-title">
+                            二、环境准备与工具安装
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>在开始学习前，需要安装以下核心库（建议使用豆瓣镜像源加速）：</p>
+                            <pre><code class="bash">pip install lxml -i https://pypi.douban.com/simple  # 基础解析库（XPath依赖）
+pip install requests -i https://pypi.douban.com/simple  # 网页请求库
+pip install beautifulsoup4 -i https://pypi.douban.com/simple  # BeautifulSoup解析库
+pip install selenium -i https://pypi.douban.com/simple  # 动态网页爬取工具（需配合Chrome浏览器）</code></pre>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter2-3">
+                        <h3 class="chapter-title">
+                            三、XPath解析基础（解析0.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>XPath是一种在HTML/XML中定位元素的语言，适合快速提取结构化数据。</p>
+                            
+                            <h4 class="section-title">1. 核心语法</h4>
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>语法</th>
+                                        <th>作用</th>
+                                        <th>示例</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>/</td>
+                                        <td>从根节点选取</td>
+                                        <td>/html/body/div</td>
+                                    </tr>
+                                    <tr>
+                                        <td>//</td>
+                                        <td>从匹配选择的当前节点选择文档中的节点，而不考虑它们的位置</td>
+                                        <td>//div</td>
+                                    </tr>
+                                    <tr>
+                                        <td>.</td>
+                                        <td>选取当前节点</td>
+                                        <td>.</td>
+                                    </tr>
+                                    <tr>
+                                        <td>..</td>
+                                        <td>选取当前节点的父节点</td>
+                                        <td>../div</td>
+                                    </tr>
+                                    <tr>
+                                        <td>@</td>
+                                        <td>选取属性</td>
+                                        <td>//@href</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <h4 class="section-title">2. 常用函数</h4>
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>函数</th>
+                                        <th>作用</th>
+                                        <th>示例</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>text()</td>
+                                        <td>选取文本内容</td>
+                                        <td>//div/text()</td>
+                                    </tr>
+                                    <tr>
+                                        <td>contains()</td>
+                                        <td>检查是否包含指定字符串</td>
+                                        <td>//div[contains(@class, 'list')]</td>
+                                    </tr>
+                                    <tr>
+                                        <td>starts-with()</td>
+                                        <td>检查是否以指定字符串开头</td>
+                                        <td>//a[starts-with(@href, 'http')]</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter2-4">
+                        <h3 class="chapter-title">
+                            四、BeautifulSoup解析进阶（解析1.py、解析2.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>BeautifulSoup是Python的一个HTML或XML解析库，它可以很好地处理不规范标记并生成剖析树。</p>
+                            
+                            <h4 class="section-title">1. 基本使用方法</h4>
+                            <pre><code class="python">from bs4 import BeautifulSoup
+import requests
+
+# 获取网页内容
+response = requests.get(url, headers=headers)
+html = response.text
+
+# 创建BeautifulSoup对象
+soup = BeautifulSoup(html, 'lxml')  # 使用lxml解析器
+
+# 查找元素
+# 查找第一个符合条件的标签
+title_tag = soup.find('title')
+print(title_tag.text)
+
+# 查找所有符合条件的标签
+a_tags = soup.find_all('a')
+for tag in a_tags:
+    print(tag.get('href'))</code></pre>
+                            
+                            <h4 class="section-title">2. 实战案例：电影信息提取</h4>
+                            <pre><code class="python"># 解析电影列表页面
+movies = soup.find_all('div', class_='movie-item')
+for movie in movies:
+    name = movie.find('a', class_='movie-title')['title']
+    rating = movie.find('span', class_='rating').text
+    print(f"电影：{name}，评分：{rating}")</code></pre>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter2-5">
+                        <h3 class="chapter-title">
+                            五、数据存储（解析4.py、解析5.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>解析后的数据需要保存到本地，常用格式为TXT和JSON。</p>
+                            
+                            <h4 class="section-title">1. TXT文件存储（解析4.py核心）</h4>
+                            <pre><code class="python">from pathlib import Path
+def write_to_txt(data, page):
+    # 定义文件路径（当前目录下的txt文件）
+    file_path = Path.cwd() / "movies.txt"
+    # 格式化内容
+    content = [f"=====第{page}页====="]
+    for i, movie in enumerate(data, 1):
+        content.append(f"{i}，名称：{movie['title']}，评分：{movie['rating']}")
+    # 写入文件（utf-8编码确保中文正常）
+    with open(file_path, "a", encoding='utf-8') as f:  # 'a'表示追加写入
+        f.write('\n'.join(content))
+    print(f"第{page}页数据已保存到{file_path}")</code></pre>
+                            
+                            <h4 class="section-title">2. 注意事项</h4>
+                            <ul>
+                                <li>必须指定encoding='utf-8'，否则中文可能乱码</li>
+                                <li>使用Path处理路径更跨平台（兼容Windows/Linux）</li>
+                                <li>追加模式（"a"）适合分页数据，覆盖模式用"w"</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter2-6">
+                        <h3 class="chapter-title">
+                            六、动态网页爬取（解析3_1.py）
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <p>对于需要登录、滚动加载的动态网页（如花瓣网），需用Selenium模拟浏览器操作。</p>
+                            
+                            <h4 class="section-title">1. 核心步骤</h4>
+                            <pre><code class="python">from selenium import webdriver
+from selenium.webdriver.common.by import By
+import time
+
+# 1. 初始化浏览器（无头模式：不显示界面）
+options = webdriver.ChromeOptions()
+options.add_argument("--headless")  # 无头模式
+driver = webdriver.Chrome(options=options)
+# 2. 访问网页并操作
+driver.get("http://huaban.com")
+time.sleep(3)  # 等待页面加载
+# 3. 模拟登录（示例）
+driver.find_element(By.XPATH, '//a[@class="login"]').click()  # 点击登录
+driver.find_element(By.XPATH, '//input[@name="email"]').send_keys("账号")
+driver.find_element(By.XPATH, '//input[@name="password"]').send_keys("密码")
+driver.find_element(By.XPATH, '//a[@class="btn"]').click()  # 点击登录按钮
+# 4. 滚动加载更多内容（处理懒加载）
+for _ in range(3):  # 滚动3次
+    driver.execute_script("window.scrollBy(0, 1000)")  # 向下滚动1000像素
+    time.sleep(2)
+# 5. 提取数据（示例：获取图片链接）
+images = driver.find_elements(By.XPATH, '//img')
+for img in images:
+    print(img.get_attribute("src"))  # 获取图片URL
+# 6. 关闭浏览器
+driver.quit()</code></pre>
+                            
+                            <h4 class="section-title">2. 注意事项</h4>
+                            <ul>
+                                <li>需下载与Chrome版本匹配的ChromeDriver，并确保在环境变量中</li>
+                                <li>操作后加time.sleep()等待页面加载，避免元素未出现导致错误</li>
+                            </ul>
+                        </div>
+                    </section>
+
+                    <section class="chapter" id="chapter2-7">
+                        <h3 class="chapter-title">
+                            七、实战总结
+                            <button class="toggle-btn">▼</button>
+                        </h3>
+                        <div class="chapter-content">
+                            <ul>
+                                <li>静态网页：优先用requests+XPath/BeautifulSoup（速度快）</li>
+                                <li>动态网页：用selenium模拟浏览器（兼容性好，速度较慢）</li>
+                                <li>数据存储：简单文本用TXT，结构化数据用JSON</li>
+                            </ul>
+                            
+                            <h4 class="section-title">避坑指南：</h4>
+                            <ul>
+                                <li>中文乱码：写入文件时指定encoding='utf-8'</li>
+                                <li>元素定位失败：检查XPath/CSS选择器是否正确，加等待时间</li>
+                                <li>反爬限制：添加user-Agent头，控制请求频率</li>
+                            </ul>
+                        </div>
+                    </section>
+                </article>
+            </section>
+        </div>
+    </main>
+
+    <!-- 底部信息区 -->
+    <footer class="footer">
+        <div class="container">
+            <p>Python爬虫学习笔记 © 2025 更新时间：2025-10-30</p>
+            <p>使用HTML5、CSS3和JavaScript开发</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

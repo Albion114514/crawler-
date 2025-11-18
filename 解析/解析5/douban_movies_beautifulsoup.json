@@ -1,0 +1,622 @@
+[
+  {
+    "电影名称": "鬼灭之刃：无限城篇 第一章 猗窝座再袭",
+    "评分": "8.7",
+    "导演": "近藤光 外崎春雄",
+    "主演": "花江夏树 / 鬼头明里 / 下野纮",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926775179.webp",
+    "购票链接": "https://movie.douban.com/subject/36524559/?from=playing_poster"
+  },
+  {
+    "电影名称": "惊天魔盗团3",
+    "评分": "6.2",
+    "导演": "鲁本·弗雷斯彻",
+    "主演": "杰西·艾森伯格 / 伍迪·哈里森 / 戴夫·弗兰科",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926399098.webp",
+    "购票链接": "https://movie.douban.com/subject/26404869/?from=playing_poster"
+  },
+  {
+    "电影名称": "三滴血",
+    "评分": "6.5",
+    "导演": "康博",
+    "主演": "胡歌 / 文淇 / 高子淇",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926340017.webp",
+    "购票链接": "https://movie.douban.com/subject/30286126/?from=playing_poster"
+  },
+  {
+    "电影名称": "一战再战",
+    "评分": "8.2",
+    "导演": "保罗·托马斯·安德森",
+    "主演": "莱昂纳多·迪卡普里奥 / 西恩·潘 / 本尼西奥·德尔·托罗",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2925146362.webp",
+    "购票链接": "https://movie.douban.com/subject/36176155/?from=playing_poster"
+  },
+  {
+    "电影名称": "铁血战士：杀戮之地",
+    "评分": "7.4",
+    "导演": "丹·特拉亨伯格",
+    "主演": "艾丽·范宁 / 迪米特里乌斯·舒斯特-科洛阿玛坦吉 / 卡梅伦·布朗",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926391728.webp",
+    "购票链接": "https://movie.douban.com/subject/36707378/?from=playing_poster"
+  },
+  {
+    "电影名称": "永无止境",
+    "评分": "0",
+    "导演": "许慧晶",
+    "主演": "张伟丽 / 蔡学军 / 张军",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2927010998.webp",
+    "购票链接": "https://movie.douban.com/subject/36942816/?from=playing_poster"
+  },
+  {
+    "电影名称": "日掛中天",
+    "评分": "7.2",
+    "导演": "蔡尚君",
+    "主演": "辛芷蕾 / 张颂文 / 冯绍峰",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2926379611.webp",
+    "购票链接": "https://movie.douban.com/subject/36964147/?from=playing_poster"
+  },
+  {
+    "电影名称": "天鹰战士：最后的冲击",
+    "评分": "9.2",
+    "导演": "庵野秀明 鹤卷和哉 中山胜一 前田真宏",
+    "主演": "绪方惠美 / 林原惠美 / 宫村优子",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926348297.webp",
+    "购票链接": "https://movie.douban.com/subject/10428501/?from=playing_poster"
+  },
+  {
+    "电影名称": "女孩",
+    "评分": "7.2",
+    "导演": "舒淇",
+    "主演": "邱泽 / 汤毓绮 / 白小樱",
+    "类型": "nowplaying",
+    "地区": "中国台湾 中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926252007.webp",
+    "购票链接": "https://movie.douban.com/subject/36986482/?from=playing_poster"
+  },
+  {
+    "电影名称": "即兴谋杀",
+    "评分": "5.0",
+    "导演": "程亚楠",
+    "主演": "李庚希 / 邓家佳 / 刘奕铁",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926251249.webp",
+    "购票链接": "https://movie.douban.com/subject/36596912/?from=playing_poster"
+  },
+  {
+    "电影名称": "小林家的龙丫头：怕寂寞的龙",
+    "评分": "7.4",
+    "导演": "石原立也",
+    "主演": "长绳麻理亚 / 田村睦心 / 桑原由气",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926425342.webp",
+    "购票链接": "https://movie.douban.com/subject/37037980/?from=playing_poster"
+  },
+  {
+    "电影名称": "下一个台风",
+    "评分": "7.2",
+    "导演": "李玉",
+    "主演": "张子枫 / 张伟丽 / 李心洁",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2925490243.webp",
+    "购票链接": "https://movie.douban.com/subject/36752985/?from=playing_poster"
+  },
+  {
+    "电影名称": "毕正明的证明",
+    "评分": "7.2",
+    "导演": "佟志坚",
+    "主演": "王安宇 / 张天爱 / 聂远",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2925338366.webp",
+    "购票链接": "https://movie.douban.com/subject/36402017/?from=playing_poster"
+  },
+  {
+    "电影名称": "震耳欲聋",
+    "评分": "7.4",
+    "导演": "万力",
+    "主演": "檀健次 / 兰西雅 / 王戈",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2925558247.webp",
+    "购票链接": "https://movie.douban.com/subject/37107063/?from=playing_poster"
+  },
+  {
+    "电影名称": "偷天盗日",
+    "评分": "6.1",
+    "导演": "达伦·阿伦诺夫斯基",
+    "主演": "奥斯汀·巴特勒 / 雷吉娜·金 / 佐伊·克罗维兹",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925627549.webp",
+    "购票链接": "https://movie.douban.com/subject/36779171/?from=playing_poster"
+  },
+  {
+    "电影名称": "浪浪人生",
+    "评分": "6.1",
+    "导演": "马林",
+    "主演": "黄渤 / 范丞丞 / 殷桃",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925348960.webp",
+    "购票链接": "https://movie.douban.com/subject/36207392/?from=playing_poster"
+  },
+  {
+    "电影名称": "阳光俱乐部",
+    "评分": "0",
+    "导演": "魏书钧",
+    "主演": "黄晓明 / 陆小芬 / 祖峰",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926003990.webp",
+    "购票链接": "https://movie.douban.com/subject/36754198/?from=playing_poster"
+  },
+  {
+    "电影名称": "志愿军：浴血和平",
+    "评分": "7.2",
+    "导演": "陈凯歌",
+    "主演": "张子枫 / 宋佳 / 朱亚文",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925438718.webp",
+    "购票链接": "https://movie.douban.com/subject/36296619/?from=playing_poster"
+  },
+  {
+    "电影名称": "不要错过你",
+    "评分": "0",
+    "导演": "杨宥瑜",
+    "主演": "林奕岚 / 詹怀云 / 刘韦辰",
+    "类型": "nowplaying",
+    "地区": "中国台湾",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926348332.webp",
+    "购票链接": "https://movie.douban.com/subject/36642490/?from=playing_poster"
+  },
+  {
+    "电影名称": "风林火山",
+    "评分": "6.4",
+    "导演": "麦浚龙",
+    "主演": "金城武 / 刘青云 / 梁家辉",
+    "类型": "nowplaying",
+    "地区": "中国香港 中国大陆",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2925142654.webp",
+    "购票链接": "https://movie.douban.com/subject/26351864/?from=playing_poster"
+  },
+  {
+    "电影名称": "刺杀小说家2",
+    "评分": "5.8",
+    "导演": "路阳",
+    "主演": "邓超 / 董子健 / 雷佳音",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2925135677.webp",
+    "购票链接": "https://movie.douban.com/subject/35382381/?from=playing_poster"
+  },
+  {
+    "电影名称": "世界计划：无法歌唱的初音未来",
+    "评分": "6.9",
+    "导演": "畑博之",
+    "主演": "藤田咲 / 下田麻美 / 浅川悠",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926041840.webp",
+    "购票链接": "https://movie.douban.com/subject/36982741/?from=playing_poster"
+  },
+  {
+    "电影名称": "象山发光事件",
+    "评分": "5.7",
+    "导演": "赵域",
+    "主演": "小沈阳 / 王唯 / 张登平",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926607448.webp",
+    "购票链接": "https://movie.douban.com/subject/36617018/?from=playing_poster"
+  },
+  {
+    "电影名称": "怪猴",
+    "评分": "5.1",
+    "导演": "奥斯古德·珀金斯",
+    "主演": "西奥·詹姆斯 / 塔提阿娜·玛斯拉尼 / 克里斯蒂安·康佛瑞",
+    "类型": "nowplaying",
+    "地区": "美国 英国 加拿大",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2926266557.webp",
+    "购票链接": "https://movie.douban.com/subject/36402080/?from=playing_poster"
+  },
+  {
+    "电影名称": "F1：狂飙飞车",
+    "评分": "8.7",
+    "导演": "约瑟夫·科辛斯基",
+    "主演": "布拉德·皮特 / 戴姆森·伊德瑞斯 / 哈维尔·巴登",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2922238175.webp",
+    "购票链接": "https://movie.douban.com/subject/35689244/?from=playing_poster"
+  },
+  {
+    "电影名称": "731",
+    "评分": "0",
+    "导演": "赵林山",
+    "主演": "姜武 / 王志文 / 李乃文",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2923955351.webp",
+    "购票链接": "https://movie.douban.com/subject/27605659/?from=playing_poster"
+  },
+  {
+    "电影名称": "三国的星空第一部",
+    "评分": "7.2",
+    "导演": "于孟 袁原",
+    "主演": "檀健次 / 路金波 / 旺旺",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925681858.webp",
+    "购票链接": "https://movie.douban.com/subject/36830173/?from=playing_poster"
+  },
+  {
+    "电影名称": "红豆",
+    "评分": "5.3",
+    "导演": "邹颖",
+    "主演": "邓丽欣 / 任达华 / 魏浚笙",
+    "类型": "nowplaying",
+    "地区": "中国香港",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2926762704.webp",
+    "购票链接": "https://movie.douban.com/subject/36733067/?from=playing_poster"
+  },
+  {
+    "电影名称": "关于约会的一切",
+    "评分": "8.1",
+    "导演": "保罗·杰诺维塞",
+    "主演": "爱德华多·莱奥 / 皮拉尔·福格莉亚蒂 / 埃马努艾拉·法内利",
+    "类型": "nowplaying",
+    "地区": "意大利",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2924636647.webp",
+    "购票链接": "https://movie.douban.com/subject/37067150/?from=playing_poster"
+  },
+  {
+    "电影名称": "红嫁衣：纸新娘",
+    "评分": "0",
+    "导演": "徐俊",
+    "主演": "何雨宸 / 贺刚 / 袁祥仁",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2923023292.webp",
+    "购票链接": "https://movie.douban.com/subject/37143065/?from=playing_poster"
+  },
+  {
+    "电影名称": "乱",
+    "评分": "8.9",
+    "导演": "黑泽明",
+    "主演": "仲代达矢 / 寺尾聪 / 根津甚八",
+    "类型": "nowplaying",
+    "地区": "日本 法国",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2556724149.webp",
+    "购票链接": "https://movie.douban.com/subject/1296196/?from=playing_poster"
+  },
+  {
+    "电影名称": "走到尽头",
+    "评分": "6.4",
+    "导演": "藤井道人",
+    "主演": "冈田准一 / 绫野刚 / 广末凉子",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2926704275.webp",
+    "购票链接": "https://movie.douban.com/subject/36171368/?from=playing_poster"
+  },
+  {
+    "电影名称": "陪你到清晨",
+    "评分": "0",
+    "导演": "田艳",
+    "主演": "曲天宇 / 闭国锦",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2926041155.webp",
+    "购票链接": "https://movie.douban.com/subject/37562114/?from=playing_poster"
+  },
+  {
+    "电影名称": "罗拉快跑",
+    "评分": "8.1",
+    "导演": "汤姆·提克威",
+    "主演": "弗朗卡·波滕特 / 莫里兹·布雷多 / 赫伯特·克瑙普",
+    "类型": "nowplaying",
+    "地区": "德国",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2574867081.webp",
+    "购票链接": "https://movie.douban.com/subject/1292275/?from=playing_poster"
+  },
+  {
+    "电影名称": "坏蛋联盟2",
+    "评分": "7.6",
+    "导演": "皮埃尔·佩里费尔  J·P·桑斯",
+    "主演": "山姆·洛克威尔 / 马克·马龙 / 奥卡菲娜",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2923073504.webp",
+    "购票链接": "https://movie.douban.com/subject/36829507/?from=playing_poster"
+  },
+  {
+    "电影名称": "绮梦之旅",
+    "评分": "5.7",
+    "导演": "郭共达",
+    "主演": "玛格特·罗比 / 科林·法瑞尔 / 凯文·克莱恩",
+    "类型": "nowplaying",
+    "地区": "美国 爱尔兰",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2925280995.webp",
+    "购票链接": "https://movie.douban.com/subject/35295232/?from=playing_poster"
+  },
+  {
+    "电影名称": "步履不停",
+    "评分": "8.8",
+    "导演": "是枝裕和",
+    "主演": "阿部宽 / 夏川结衣 / 江原由希子",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2375245718.webp",
+    "购票链接": "https://movie.douban.com/subject/2222996/?from=playing_poster"
+  },
+  {
+    "电影名称": "极地大冒险3",
+    "评分": "0",
+    "导演": "乔根·莱尔丹 卡里·尤索宁",
+    "主演": "Matthew Whelan / Emma Jenkins / Dermot Magennis",
+    "类型": "nowplaying",
+    "地区": "丹麦 芬兰",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925523950.webp",
+    "购票链接": "https://movie.douban.com/subject/35861110/?from=playing_poster"
+  },
+  {
+    "电影名称": "胡阿姨的花园",
+    "评分": "8.0",
+    "导演": "潘志琪",
+    "主演": "",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2919218038.webp",
+    "购票链接": "https://movie.douban.com/subject/30358068/?from=playing_poster"
+  },
+  {
+    "电影名称": "被嫌弃的松子的一生",
+    "评分": "8.8",
+    "导演": "中岛哲也",
+    "主演": "中谷美纪 / 永山瑛太 / 香川照之",
+    "类型": "nowplaying",
+    "地区": "日本",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p884763596.webp",
+    "购票链接": "https://movie.douban.com/subject/1787291/?from=playing_poster"
+  },
+  {
+    "电影名称": "特写",
+    "评分": "8.8",
+    "导演": "阿巴斯·基亚罗斯塔米",
+    "主演": "侯赛因·萨布齐恩 / 莫森·马克马尔巴夫 / Abolfazl Ahankhah",
+    "类型": "nowplaying",
+    "地区": "伊朗",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2350715785.webp",
+    "购票链接": "https://movie.douban.com/subject/1303521/?from=playing_poster"
+  },
+  {
+    "电影名称": "阮玲玉",
+    "评分": "8.7",
+    "导演": "关锦鹏",
+    "主演": "张曼玉 / 梁家辉 / 秦汉",
+    "类型": "nowplaying",
+    "地区": "中国香港",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p768817927.webp",
+    "购票链接": "https://movie.douban.com/subject/1293414/?from=playing_poster"
+  },
+  {
+    "电影名称": "四百击",
+    "评分": "8.9",
+    "导演": "弗朗索瓦·特吕弗",
+    "主演": "让-皮埃尔·利奥德 / 克莱尔·莫里耶 / 阿尔贝·雷米",
+    "类型": "nowplaying",
+    "地区": "法国",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2191743027.webp",
+    "购票链接": "https://movie.douban.com/subject/1300056/?from=playing_poster"
+  },
+  {
+    "电影名称": "猪猪侠·一只老猪的逆袭",
+    "评分": "4.9",
+    "导演": "陆锦明 钟彧 李腾栋",
+    "主演": "陆双 / 山新 / 唐嶷",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2925146421.webp",
+    "购票链接": "https://movie.douban.com/subject/37282414/?from=playing_poster"
+  },
+  {
+    "电影名称": "白马姐妹",
+    "评分": "0",
+    "导演": "张同道 梁伟",
+    "主演": "",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925553578.webp",
+    "购票链接": "https://movie.douban.com/subject/37282797/?from=playing_poster"
+  },
+  {
+    "电影名称": "深深眷恋",
+    "评分": "0",
+    "导演": "康健民",
+    "主演": "李岷城 / 余昊洋 / 陈久龙",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2908962561.webp",
+    "购票链接": "https://movie.douban.com/subject/36431059/?from=playing_poster"
+  },
+  {
+    "电影名称": "哀乐中年",
+    "评分": "9.3",
+    "导演": "桑弧",
+    "主演": "石挥 / 朱嘉琛 / 韩非",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2926457320.webp",
+    "购票链接": "https://movie.douban.com/subject/4719384/?from=playing_poster"
+  },
+  {
+    "电影名称": "蓝白红三部曲之白",
+    "评分": "8.3",
+    "导演": "克日什托夫·基耶斯洛夫斯基",
+    "主演": "齐伯尼·查马修瓦斯基 / 朱莉·德尔佩 / 雅努什·加约斯",
+    "类型": "nowplaying",
+    "地区": "法国 波兰 瑞士",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1604838524.webp",
+    "购票链接": "https://movie.douban.com/subject/1292049/?from=playing_poster"
+  },
+  {
+    "电影名称": "死神来了：血脉诅咒",
+    "评分": "6.9",
+    "导演": "亚当·B·斯坦 扎克·利波夫斯基",
+    "主演": "凯特琳·桑塔·胡安娜 / 特欧·布里奥尼斯 / 理查德·哈蒙",
+    "类型": "nowplaying",
+    "地区": "美国",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2924000768.webp",
+    "购票链接": "https://movie.douban.com/subject/30429388/?from=playing_poster"
+  },
+  {
+    "电影名称": "城南旧事",
+    "评分": "9.1",
+    "导演": "吴贻弓",
+    "主演": "沈洁 / 张丰毅 / 张闽",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2178268394.webp",
+    "购票链接": "https://movie.douban.com/subject/1300894/?from=playing_poster"
+  },
+  {
+    "电影名称": "蜂巢幽灵",
+    "评分": "8.4",
+    "导演": "维克多·艾里斯",
+    "主演": "费尔南多·费尔南·戈麦斯 / 特蕾莎·金佩拉 / 安娜·托伦特",
+    "类型": "nowplaying",
+    "地区": "西班牙",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2913367329.webp",
+    "购票链接": "https://movie.douban.com/subject/1401900/?from=playing_poster"
+  },
+  {
+    "电影名称": "柔道龙虎榜",
+    "评分": "7.7",
+    "导演": "杜琪峰",
+    "主演": "古天乐 / 郭富城 / 应采儿",
+    "类型": "nowplaying",
+    "地区": "中国香港",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2327278253.webp",
+    "购票链接": "https://movie.douban.com/subject/1308796/?from=playing_poster"
+  },
+  {
+    "电影名称": "五至七时的克莱奥",
+    "评分": "8.7",
+    "导演": "阿涅斯·瓦尔达",
+    "主演": "科琳娜·马尔尚 / 安托万·布尔塞耶 / 多米妮克·达夫雷",
+    "类型": "nowplaying",
+    "地区": "法国 意大利",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2173127960.webp",
+    "购票链接": "https://movie.douban.com/subject/1294565/?from=playing_poster"
+  },
+  {
+    "电影名称": "玛丽埃尔都知道",
+    "评分": "0",
+    "导演": "弗雷德里克·汉巴莱克",
+    "主演": "尤莉亚·延奇 / 费利克斯·克拉默 / 莱妮·盖泽勒",
+    "类型": "nowplaying",
+    "地区": "德国",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2919736331.webp",
+    "购票链接": "https://movie.douban.com/subject/37067530/?from=playing_poster"
+  },
+  {
+    "电影名称": "小山河",
+    "评分": "5.2",
+    "导演": "彭臣",
+    "主演": "陈昊宇 / 吴彦姝 / 彦希",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2925016178.webp",
+    "购票链接": "https://movie.douban.com/subject/33454896/?from=playing_poster"
+  },
+  {
+    "电影名称": "窗外是蓝星",
+    "评分": "8.6",
+    "导演": "朱翌冉",
+    "主演": "翟志刚 / 王亚平 / 叶光富",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img1.doubanio.com/view/photo/s_ratio_poster/public/p2924758250.webp",
+    "购票链接": "https://movie.douban.com/subject/37007685/?from=playing_poster"
+  },
+  {
+    "电影名称": "带你回家",
+    "评分": "0",
+    "导演": "贺伯亚",
+    "主演": "王真儿 / 李萍 / 李媛",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2926260815.webp",
+    "购票链接": "https://movie.douban.com/subject/37359180/?from=playing_poster"
+  },
+  {
+    "电影名称": "光",
+    "评分": "6.7",
+    "导演": "汤姆·提克威",
+    "主演": "拉斯·艾丁格 / 尼科莱特·克雷比茨 /  塔拉·阿尔·迪恩",
+    "类型": "nowplaying",
+    "地区": "德国 法国",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2917659181.webp",
+    "购票链接": "https://movie.douban.com/subject/36453629/?from=playing_poster"
+  },
+  {
+    "电影名称": "默尔恩来信",
+    "评分": "0",
+    "导演": "马丁娜·普里斯纳",
+    "主演": "Havva Arslan / Ibrahim Arslan / Namik Arslan",
+    "类型": "nowplaying",
+    "地区": "德国",
+    "海报链接": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2917731266.webp",
+    "购票链接": "https://movie.douban.com/subject/37164978/?from=playing_poster"
+  },
+  {
+    "电影名称": "午夜怪谈2",
+    "评分": "0",
+    "导演": "朱迅 ",
+    "主演": "熊婧文 / 韩陌 / 姚致远",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2925034131.webp",
+    "购票链接": "https://movie.douban.com/subject/37434327/?from=playing_poster"
+  },
+  {
+    "电影名称": "放下手机",
+    "评分": "0",
+    "导演": "黄东升",
+    "主演": "胡子程 / 张旭辰 / 苇青",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2924374317.webp",
+    "购票链接": "https://movie.douban.com/subject/37229362/?from=playing_poster"
+  },
+  {
+    "电影名称": "一“箭”钟情",
+    "评分": "0",
+    "导演": "王安庆",
+    "主演": "孙嘉琪 / 韩博 / 王时雨",
+    "类型": "nowplaying",
+    "地区": "中国大陆",
+    "海报链接": "https://img2.doubanio.com/cuphead/movie-static/pics/movie_default_large.png",
+    "购票链接": "https://movie.douban.com/subject/37667982/?from=playing_poster"
+  }
+]
